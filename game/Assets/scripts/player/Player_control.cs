@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Player_control : MonoBehaviour
 {
-    public float motorForce = 10f;
+    public float motorForce = 100f;
     public float turnForce = 50f;
     public float maxSpeed = 19f;
     public float grip = 0.9f;
